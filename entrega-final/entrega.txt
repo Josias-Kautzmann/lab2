@@ -1,0 +1,17 @@
+nota sugerida: 07 de 10
+
+estou no 9o semestre e esta é a 3a vez que faço a disciplina. A primeira vez foi em 
+2023.1 com o professor jvlima. na época eu nem sequer consegui
+desenvolver o space invaders. em 2024.2 tentei novamente com o senhor, na segunda
+tentativa eu pelo menos consegui zipar uma entrega que compilava,
+mas estava com erros nos ultimos trabalhos que eu não consegui resolver.
+
+nessa terceira tentativa eu consegui realizar as entregas. mas utilizei IA como apoio 
+na implementação e revisão de código.
+
+ao longo das tentativas perdi muito o interesse por programação, só de abrir uma IDE
+a minha cabeça ferve, quero seguir outra área. 
+
+sugiro 7 porque comparando com as duas tentativas anteriores,
+dessa vez consegui concluir e entregar os quatro trabalhos. 
+aprendi, mas precisei de ajuda na implementação.
